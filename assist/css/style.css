@@ -13,16 +13,22 @@ ul {
     display: flex;
     gap: 20px;
     color: white;
+    font-size: 13px;
     margin-top: 5px;
+    padding: 10px 20px;
 }
 
 .hilight {
     color: aqua;
-
+    font-weight: bold;
 }
 
 #shift {
     margin-left: auto;
+    margin-top: 3px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
 
 #sft {
@@ -31,24 +37,112 @@ ul {
 
 .h1-style {
     color: white;
+    margin: 140px 0 10px 30px;
+    font-size: 25px;
+    font-family: "Buda", serif;
+    font-weight: 300;
+    font-style: normal;
 }
 
 .h4-style {
     color: white;
+    margin: 0 0 10px 30px;
+    font-family: "Buda", serif;
+    font-weight: 300;
+    font-style: normal;
 }
 
-.container{
-    background-image: url('car.png');
+.container {
+    background-image: url('../images/jaja.jpg');
     background-size: cover;
     background-repeat: no-repeat;
+    height: 457px;
+    display: flex;
 }
 
-.hover:hover{
+.hover:hover {
     color: aqua;
     cursor: pointer;
     text-decoration: underline;
 }
 
-.side{
+.side {
     margin-left: 10px;
+    font-size: 20px;
+    font-family: "Buda", serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.btn {
+    padding: 5px 10px;
+    background: linear-gradient(145deg, #1a1a1a, #000000);
+    color: #e0e0e0;
+    border: 1px solid #333;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    outline: none;
+       font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -120%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(to right,
+            transparent,
+            rgba(0, 242, 255, 0.1),
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transform: rotate(25deg);
+    transition: 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:hover {
+    color: #fff;
+    border-color: #00f2ff;
+    letter-spacing: 5px;
+    box-shadow:
+        0 0 30px rgba(0, 242, 255, 0.3),
+        inset 0 0 15px rgba(0, 242, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.btn:hover::before {
+    left: 150%;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: #00f2ff;
+    transition: all 0.4s ease;
+    transform: translateX(-50%);
+}
+
+.btn:hover::after {
+    width: 80%;
+}
+
+#dwn {
+    margin-top: 3px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
