@@ -5,7 +5,9 @@
 
 body {
     background-color: black;
-    font-family: Garamond, serif;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
 
 ul {
@@ -50,6 +52,7 @@ ul {
     font-family: "Buda", serif;
     font-weight: 300;
     font-style: normal;
+    font-size: 20px;
 }
 
 .container {
@@ -89,7 +92,7 @@ ul {
     cursor: pointer;
     transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     outline: none;
-       font-family: "Inter", sans-serif;
+    font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
 }
@@ -145,4 +148,223 @@ ul {
     font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
+    transition: 0.5s;
+}
+
+.hilight {
+    display: inline-block;
+    opacity: 0;
+    filter: blur(8px);
+    animation: ignition 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.text-reveal {
+    opacity: 0;
+    display: inline-block;
+    transform: translateX(-15px);
+    animation: sideReveal 0.8s ease-out 1.2s forwards;
+    font-size: 30px;
+}
+
+.h4-style {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: cinematicFade 1s ease-out 1.8s forwards;
+}
+
+@keyframes ignition {
+    0% {
+        opacity: 0;
+        filter: blur(10px);
+        transform: scale(1.1);
+    }
+
+    100% {
+        opacity: 1;
+        filter: blur(0);
+        transform: scale(1);
+        text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+    }
+}
+
+@keyframes sideReveal {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes cinematicFade {
+    to {
+        opacity: 0.7;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glowPulse {
+    from {
+        text-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+    }
+
+    to {
+        text-shadow: 0 0 25px rgba(0, 255, 255, 0.9), 0 0 40px rgba(0, 255, 255, 0.3);
+    }
+}
+
+.h2-style {
+    color: aqua;
+    text-align: center;
+    margin: 20px 0 10px 0;
+}
+
+
+.card {
+    background: linear-gradient(180deg, #111 0%, #000 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    width: 300px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.head1 {
+    display: flex;
+}
+
+.line {
+    color: #ffffff;
+    width: 280px;
+    height: 1px;
+    margin: 13px 5px 13px 5px;
+    background-color: gray;
+}
+
+.name {
+    font-family: "Buda", serif;
+    color: white;
+    margin: 5px 0 0 10px;
+}
+
+.cost {
+    font-family: "Inter", sans-serif;
+    color: aqua;
+    border: 2px solid #00f2ff;
+    border-radius: 20px;
+    padding: 5px;
+    font-size: 11px;
+    background: linear-gradient(135deg, rgba(0, 242, 255, 0.15) 0%, rgba(0, 100, 120, 0.3) 50%, rgba(0, 50, 80, 0.2) 100%);
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.4), inset 0 0 10px rgba(0, 242, 255, 0.1);
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.6);
+    backdrop-filter: blur(10px);
+    margin-left: 90px;
+}
+
+.title {
+    color: grey;
+    font-size: 10px;
+    margin: 5px 0 0 10px;
+}
+
+.h2-style {
+    color: aqua;
+    text-align: center;
+    margin: 20px 0 10px 0;
+    font-family: "Inter", sans-serif;
+}
+
+.btn2 {
+    color: white;
+    background-color: transparent;
+    border: 2px solid rgb(255, 255, 255);
+    padding: 10px 100px;
+    margin: 10px;
+    margin-left: 20px;
+    font-family: "Inter", sans-serif;
+    border-radius: 10px;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+}
+
+.s1 {
+    font-family: "Inter", sans-serif;
+    color: grey;
+    font-size: 11px;
+    margin: 0 0 0 30px;
+}
+
+.s {
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 10px;
+}
+
+.space {
+    width: 1px;
+    height: 30px;
+    background-color: grey;
+    color: #ffffff;
+    margin: 0 10px 0 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.8);
+    border-color: #00f2ff;
+
+    .btn2 {
+        background-color: white;
+        color: black;
+        transition: 0.5s;
+        cursor: pointer;
+        font-weight: bold;
+    }
+}
+
+.row1 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.adjustable-img {
+    width: 300px;
+    height: 168px;
+    resize: both;
+    overflow: auto;
+    display: block;
+}
+
+.row2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.linee {
+    color: aqua;
+    width: 60px;
+    height: 1px;
+    background-color: aqua;
+    margin: 10px 0 10px 10px;
+}
+
+.fst-abt {
+    display: flex;
+    align-items: left;
+   
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+.fst-model{
+     display: flex;
+    align-items: left;
+    margin-left: 10px;
+    margin-bottom: 20px;
 }
